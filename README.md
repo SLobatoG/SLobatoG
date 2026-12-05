@@ -10,11 +10,21 @@
 
 ### 📂 Public repositories
 
-- 🎓 Academic repositories
-<!-- List academic repositories -->
-
-- 🖥️ Professional repositories
 <!-- List professional repositories -->
+- 🖥️ Featured and professional repositories
+  - **DJANGO01 - Conquer Blocks - PFM ProjectFlow app deployed on Render** ( [Video](https://www.youtube.com/watch?v=qCQFoLZ9oIQ) · [Live](https://projectflow-uoj0.onrender.com) · [Repo](https://github.com/SLobatoG/DJANGO01-PFM_ProjectFlow-App) )
+
+<!-- List academic repositories -->
+- 🎓 Academic repositories
+  - **CSS01 - Conquer Blocks - GlowQueen beauty website** ( [Live](https://slobatog.github.io/CSS01-GlowQueen_beauty-Website) · [Repo](https://github.com/SLobatoG/CSS01-GlowQueen_beauty-Website) )
+  - **CSS02 - Conquer Blocks - GathSession community website** ( [Live](https://slobatog.github.io/CSS02-GathSession_community-Website) · [Repo](https://github.com/SLobatoG/CSS02-GathSession_community-Website) )
+  - **CSS03 - Conquer Blocks - Modern art gallery responsive website** ( [Live](https://slobatog.github.io/CSS03-Modern_art_gallery-Website) · [Repo](https://github.com/SLobatoG/CSS03-Modern_art_gallery-Website) )
+  - **CSS04 - Conquer Blocks - Adam Keyes portfolio responsive website** ( [Live](https://slobatog.github.io/CSS04-Adam_Keyes_portfolio-Website) · [Repo](https://github.com/SLobatoG/CSS04-Adam_Keyes_portfolio-Website) )
+  - **CSS05 - Conquer Blocks - Conquer Blocks new style responsive website** ( [Live](https://slobatog.github.io/CSS05-Conquer_blocks-Website) · [Repo](https://github.com/SLobatoG/CSS05-Conquer_blocks-Website) )
+  - **JS01 - Conquer Blocks – JavaScript multilist exercices app** ( [Live](https://slobatog.github.io/JS01-JavaScript_exercises-App) · [Repo](https://github.com/SLobatoG/JS01-JavaScript_exercises-App) )
+  - **JS02 - Conquer Blocks – Sudoku solver app** ( [Live](https://slobatog.github.io/JS02-Sudoku_solver-App) · [Repo](https://github.com/SLobatoG/JS02-Sudoku_solver-App) )
+  - **REACT01 - Conquer Blocks – React multilist exercices app** ( [Live](https://slobatog.github.io/REACT01-React_exercises-App) · [Repo](https://github.com/SLobatoG/REACT01-React_exercises-App) )
+  - **REACT02 - Conquer Blocks – Pokedex interactive app** ( [Live](https://slobatog.github.io/REACT02-Pokedex-App) · [Repo](https://github.com/SLobatoG/REACT02-Pokedex-App) )
 
 ### 🛠️ Tech Stack
 
