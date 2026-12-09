@@ -1,7 +1,8 @@
-<h1 align="center">Hi 👋, I'm Sergi Lobato</h1>
-<h3 align="center">Full stack spec driven developer</h3>
+<p align="center">
+  <img src="./assets/lobadev.gif" alt="Lobadev - Full-stack spec-driven developer" width="100%" />
+</p>
 
----
+### Hi 👋, I'm Sergi Lobato
 
 ### 👨‍💻 About me
 - 🔭 Recently graduated from the **Master in Full Stack Development** at Conquer Blocks, building end-to-end applications like **ProjectFlow**.
